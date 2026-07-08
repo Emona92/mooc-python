@@ -1,0 +1,19 @@
+# Bytecode y caché de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Editor
+.vscode/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de test/coverage que a veces genera el propio MOOC
+.pytest_cache/
